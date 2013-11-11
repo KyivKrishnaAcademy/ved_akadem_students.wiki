@@ -1,0 +1,1 @@
+Welcome to the ved_akadem_base_2nd_ed wiki!
