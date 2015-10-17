@@ -1,3 +1,7 @@
+## Base url http://students.veda-kiev.org.ua
+
+***
+
 ### POST /api/v1/auth/sign_in
 #### Request:
 ###### Params:
