@@ -1,4 +1,12 @@
-## Base url http://students.veda-kiev.org.ua
+## Table of content
+1. [Base url](https://github.com/KyivKrishnaAcademy/ved_akadem_students/wiki/API#base-url)
+2. [POST /api/v1/auth/sign_in](https://github.com/KyivKrishnaAcademy/ved_akadem_students/wiki/API#post-apiv1authsign_in)
+3. [GET /api/v1/auth/validate_token](https://github.com/KyivKrishnaAcademy/ved_akadem_students/wiki/API#get-apiv1authvalidate_token)
+4. [GET /api/v1/people](https://github.com/KyivKrishnaAcademy/ved_akadem_students/wiki/API#get-apiv1people)
+
+***
+### Base url
+`http://students.veda-kiev.org.ua`
 
 ***
 ### POST /api/v1/auth/sign_in
