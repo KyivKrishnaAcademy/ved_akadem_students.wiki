@@ -18,8 +18,9 @@
 #### Responce:
 
 ##### Success
+###### JSON:
 <details> 
-  <summary><b>JSON:</b></summary>
+  <summary>view</summary>
   <pre>
 {
     "data": {
