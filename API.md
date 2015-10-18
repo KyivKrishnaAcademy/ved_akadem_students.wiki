@@ -109,7 +109,9 @@ https://github.com/lynndylanhurley/devise_token_auth#usage-tldr
 ***
 ### GET /api/v1/people
 #### Details:
-TODO
+Returns an array of people.  
+If ```people_ids``` provided, returns only people with those ids.  
+If particular person is not accessible any more or was not found, the id will be present in ```deleted``` array.
 #### Request:
 ###### Params:
 * **access-token** (required)
@@ -124,6 +126,7 @@ TODO
   <summary>view</summary>
   <pre>
 {
+    "deleted": [4, 5],
     "people": [
         {
             "id": 1,
@@ -182,8 +185,7 @@ TODO
             ],
             "version": "1b5e7226992dda21e4dd48356780154e6cbc7a1c"
         }
-    ],
-    "deleted": [4, 5]
+    ]
 }
   </pre> 
 </details>
