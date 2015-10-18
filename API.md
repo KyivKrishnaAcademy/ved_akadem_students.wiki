@@ -18,14 +18,16 @@
 #### Responce:
 
 ##### Success
-###### JSON:
-
-    {
-        "data": {
-            "complex_name": String
-        }
+<details> 
+  <summary><b>JSON:</b></summary>
+  <pre>
+{
+    "data": {
+        "complex_name": String
     }
-
+}
+  </pre> 
+</details>
 ###### Headers:
 * **access-token** String
 * **client** String
