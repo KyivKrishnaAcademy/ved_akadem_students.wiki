@@ -11,6 +11,7 @@
 ***
 ### POST /api/v1/auth/sign_in
 #### Details:
+Returns ```token``` and ```client``` in responce header.  
 https://github.com/lynndylanhurley/devise_token_auth#usage-tldr
 #### Request:
 ###### Params:
@@ -58,6 +59,7 @@ https://github.com/lynndylanhurley/devise_token_auth#usage-tldr
 ***
 ### GET /api/v1/auth/validate_token
 #### Details:
+Validates if ```token``` is still valid.  
 https://github.com/lynndylanhurley/devise_token_auth#usage-tldr
 #### Request:
 ###### Params:
@@ -106,6 +108,8 @@ https://github.com/lynndylanhurley/devise_token_auth#usage-tldr
 
 ***
 ### GET /api/v1/people
+#### Details:
+TODO
 #### Request:
 ###### Params:
 * **access-token** (required)
