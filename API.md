@@ -82,3 +82,85 @@
 
 ***
 ### GET /api/v1/people
+#### Request:
+###### Params:
+* **access-token** (required)
+* **client** (required)
+* **uid** (required)
+* **people_ids** (optional) Array
+
+#### Responce:
+##### Success
+###### JSON:
+
+    {
+        "people": [
+            {
+                "id": 1,
+                "spiritual_name": "Adidas das",
+                "name": "Андрій",
+                "middle_name": null,
+                "surname": "Пума",
+                "email": null,
+                "birthday": "1975-10-11",
+                "photo": "https://pp.vk.me/c10513/u136975712/-14/x_5142fe55.jpg",
+                "groups": [
+                    "Викладачі",
+                    "Адміністратори"
+                ],
+                "telephones": [
+                    "+380 50 111 22 33"
+                ],
+                "version": "575e112ec8b9be422abc07b4b23dadd4711c1e6b"
+            },
+            {
+                "id": 2,
+                "spiritual_name": null,
+                "name": "Василий",
+                "middle_name": "Васильевич",
+                "surname": "Васин",
+                "email": "test1@example.com",
+                "birthday": "1985-10-11",
+                "photo": "https://pp.vk.me/c10513/u136975712/-14/x_5142fe55.jpg",
+                "groups": [
+                    "Студенти",
+                    "ШБ15-1",
+                    "УЧ15-2"
+                ],
+                "telephones": [
+                    "+380 50 111 22 34",
+                    "+380501112235"
+                ],
+                "version": "b5d8541a2779d5d746bc273eaee75c64d5606951"
+            },
+            {
+                "id": 3,
+                "spiritual_name": "Mahasarvajagadguru das",
+                "name": "Михайло",
+                "middle_name": "Михайлович",
+                "surname": "Михайлов",
+                "email": "test2@example.com",
+                "birthday": "1965-10-11",
+                "photo": "https://pp.vk.me/c10513/u136975712/-14/x_5142fe55.jpg",
+                "groups": [
+                    "Студенти",
+                    "ШБ15-1",
+                    "Старости"
+                ],
+                "telephones": [
+                    "+380 50 111 22 36"
+                ],
+                "version": "1b5e7226992dda21e4dd48356780154e6cbc7a1c"
+            }
+        ],
+        "deleted": [4, 5]
+    }
+
+###### Headers:
+* **access-token** String
+* **client** String
+* **uid** String
+* **expiry** Number
+
+###### Status:
+200
